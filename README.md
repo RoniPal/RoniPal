@@ -7,7 +7,7 @@
 
 <p align="left"> <a href="https://twitter.com/roni_pal_999" target="blank"><img src="https://img.shields.io/twitter/follow/roni_pal_999?logo=twitter&style=for-the-badge" alt="roni_pal_999" /></a> </p>
 
-- 🔭 I’m currently working on Banao Technologies **React Native Inter [JULY 2025 - Present]**
+- 🔭 I’m currently working on Banao Technologies **React Native Developer [JULY 2025 - September 2026]**
 
 - 👨‍💻 All of my projects are available at [https://ronipal.netlify.app/](https://ronipal.netlify.app/)
 
